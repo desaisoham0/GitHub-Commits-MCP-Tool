@@ -1,0 +1,9 @@
+[project]
+name = "github-commits-mcp"
+version = "0.1.0"
+dependencies = [
+  "mcp[cli]>=1.7.0",
+  "requests>=2.32.3",
+  "python-dotenv>=1.0.1"
+]
+requires-python = ">=3.10"
